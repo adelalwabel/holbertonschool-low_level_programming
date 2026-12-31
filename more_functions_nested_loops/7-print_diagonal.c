@@ -1,0 +1,22 @@
+#include "main.h"
+
+/**
+ * print_diagonal - draws a diagonal line
+ * @n: length of the diagonal
+ */
+void print_diagonal(int n)
+{
+	int row, col;
+
+	if (n <= 0)
+		_putchar('\n');
+
+	for (row = 0; row < n; row++)
+	{
+		for (col = 0; col < row; col++)
+			_putchar(' ');
+
+		_putchar('\\');
+		_putchar('\n');
+	}
+}
